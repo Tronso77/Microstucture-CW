@@ -1,4 +1,4 @@
-# Microstructure Coursework (Python Edition)
+# Microstructure Coursework
 
 This repository with notebooks
 covering intraday liquidity, global equity risk, and momentum-driven
