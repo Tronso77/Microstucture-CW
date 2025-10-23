@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.mypy_cache/
+*.pyc
+*.pyo
+*.DS_Store
+TTM - part 1 .py
+TTM - Part 2 .py
+part2-q3_final.ipynb
+part2-q4_finalsuri.ipynb

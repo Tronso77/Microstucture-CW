@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "microstructure"
+version = "0.1.0"
+description = "Utilities and notebooks for the SMM921 microstructure coursework"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Fabrice Sasha Inkumar"}]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "seaborn>=0.12",
+    "scipy>=1.10",
+    "statsmodels>=0.14",
+    "scikit-learn>=1.2"
+]
+
+[project.optional-dependencies]
+dev = ["nbformat>=5.9", "notebook>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
